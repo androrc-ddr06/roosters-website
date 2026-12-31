@@ -14,8 +14,8 @@
   <meta name="description" content="Book live-fire BBQ or taco catering for your Northern California event. Share your date and guest count and Roosters Rolling BBQ will send a custom quote within 24–48 hours." />
   <link rel="canonical" href="https://roostersrollingbbq.com/book.html" />
   <meta name="theme-color" content="#D5212A" />
-  <link rel="icon" type="image/png" href="/assets/brand-rooster.png" />
-  <link rel="apple-touch-icon" href="/assets/brand-rooster.png" />
+  <link rel="icon" type="image/png" href="/assets/brand-emblem.png" />
+  <link rel="apple-touch-icon" href="/assets/brand-emblem.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Roosters Rolling BBQ" />
   <meta property="og:locale" content="en_US" />
@@ -42,7 +42,7 @@
     gtag('js', new Date());
     gtag('config', 'G-GP4PMEYQV2');
   </script>
-  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="stylesheet" href="assets/styles.css?v=2" />
   <link rel="preload" href="assets/Tenaciou-HeavyOblique.woff2" as="font" type="font/woff2" crossorigin>
   <style>
     @font-face {
@@ -106,15 +106,19 @@
   </nav>
   <div id="main" tabindex="-1" style="height:64px;"></div>
 
+  <!-- PAGE HEADER -->
+  <header class="page-hero">
+    <img src="assets/media/hero-bbq-poster.jpg" alt="" class="page-hero-img" style="object-position:center;" fetchpriority="high" />
+    <div class="page-hero-body max-w-3xl mx-auto px-4 py-16 md:py-24 text-center">
+      <h1 class="text-5xl md:text-6xl font-black mb-4">Let's Plan Your Event</h1>
+      <p class="text-lg max-w-2xl mx-auto" style="color:rgba(255,255,255,0.85);">Tell us your date, headcount, and what you're craving and we'll send a custom BBQ or taco catering quote, usually within 24–48 hours.</p>
+    </div>
+  </header>
+
   <!-- FORM -->
   <div class="max-w-xl mx-auto px-4 py-16">
-    <div class="text-center mb-8">
-      <h1 class="text-4xl font-black mb-3" style="color:var(--brand-black);">Let's Plan Your Event</h1>
-      <p class="text-stone-500 leading-relaxed">Tell us your date, headcount, and what you're craving and we'll send a custom BBQ or taco catering quote, usually within 24–48 hours.</p>
-    </div>
-
-    <div class="bg-white rounded-2xl border border-stone-200 p-8 shadow-sm text-center space-y-6">
-      <div class="text-5xl" aria-hidden="true">🔥</div>
+    <div class="brand-card p-8 text-center space-y-6">
+      <img src="assets/brand-emblem.png" alt="" width="728" height="728" class="w-24 h-24 mx-auto" />
       <div>
         <h2 class="text-xl font-bold mb-2" style="color:var(--brand-black);">Start a chat to get your quote</h2>
         <p class="text-sm text-stone-600 leading-relaxed">
@@ -146,17 +150,9 @@
   <footer style="background-color:var(--brand-black);" class="text-white pt-12 pb-6 border-t border-white/10">
     <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8 mb-8">
       <div>
-        <img src="assets/logo-horizontal-white.png" alt="Roosters Rolling BBQ" style="height:32px;" class="mb-3" />
+        <img src="assets/brand-emblem.png" alt="Roosters Rolling BBQ" width="728" height="728" loading="lazy" class="w-24 h-24 mb-4" />
         <p class="text-sm" style="color:rgba(255,255,255,0.75);">Veteran-owned BBQ and taco catering. Four generations of food tradition, serving all of Northern California.</p>
-        <!-- TODO (owner): replace the Instagram and Facebook URLs with your real profile links. -->
-        <div class="flex gap-3 mt-4">
-          <a href="https://www.instagram.com/YOUR_INSTAGRAM_HANDLE" target="_blank" rel="noopener" aria-label="Roosters Rolling BBQ on Instagram" class="transition-opacity hover:opacity-100" style="color:rgba(255,255,255,0.8);">
-            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.38C1.35 2.68.94 3.35.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13.67.66 1.34 1.07 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.38.66-.67 1.07-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.38-2.13C21.32 1.35 20.65.94 19.86.63 19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm6.41-10.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44z"/></svg>
-          </a>
-          <a href="https://www.facebook.com/YOUR_FACEBOOK_PAGE" target="_blank" rel="noopener" aria-label="Roosters Rolling BBQ on Facebook" class="transition-opacity hover:opacity-100" style="color:rgba(255,255,255,0.8);">
-            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.03 4.39 11.03 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
-          </a>
-        </div>
+        <!-- Social links go here once the real Instagram / Facebook URLs are available. -->
       </div>
       <div>
         <h4 class="font-bold text-sm mb-3 tracking-wider uppercase">Quick Links</h4>
@@ -170,10 +166,10 @@
       <div>
         <h4 class="font-bold text-sm mb-3 tracking-wider uppercase">Contact</h4>
         <div class="flex flex-col gap-2 text-sm" style="color:rgba(255,255,255,0.75);">
-          <a href="tel:+17073923391" class="hover:text-white transition-colors">📞 (707) 392-3391</a>
-          <a href="mailto:rprado@roostersrollingbbq.com" class="hover:text-white transition-colors">✉️ rprado@roostersrollingbbq.com</a>
-          <span>📍 Vacaville, CA</span>
-          <span>🌎 Serving all of Northern California</span>
+          <a href="tel:+17073923391" class="inline-flex items-center gap-2 hover:text-white transition-colors"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> (707) 392-3391</a>
+          <a href="mailto:rprado@roostersrollingbbq.com" class="inline-flex items-center gap-2 hover:text-white transition-colors"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg> rprado@roostersrollingbbq.com</a>
+          <span class="inline-flex items-center gap-2"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Vacaville, CA</span>
+          <span>Serving all of Northern California</span>
         </div>
       </div>
     </div>
